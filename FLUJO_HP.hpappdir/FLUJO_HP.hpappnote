@@ -1,0 +1,12 @@
+Flujo de Potencia - HP Prime
+
+Cinco metodos de flujo de potencia con interfaz grafica:
+Gauss-Seidel, Newton-Raphson, Desacoplado, Desacoplado rapido
+y Flujo DC.
+
+Se maneja con las flechas, Enter y Esc. El boton < de la barra
+de titulo siempre vuelve atras.
+
+Hecho con amor por Bernhardt Gotschlich
+in/bernhardt-gotschlich
+Licencia GPLv3
