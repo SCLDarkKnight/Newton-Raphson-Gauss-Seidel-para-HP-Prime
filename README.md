@@ -1,4 +1,5 @@
 # Flujo de Potencia para HP Prime
+Si buscar la versión para la calculadora [TI Nspire CX CAS y CX CAS II la encontrás acá](https://github.com/SCLDarkKnight/Newton-Raphson-Gauss-Seidel-TI)
 
 **`Flujo de Potencia.hpprgm`** — una sola aplicación con interfaz gráfica que
 resuelve flujos de potencia en la calculadora, con cinco métodos:
