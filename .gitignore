@@ -12,11 +12,17 @@
 /herramientas/*.o
 /herramientas/Luna/
 
+# --- Sobras de herramientas\generar_pdf.ps1 ---
+# El PDF si se publica; el HTML intermedio (-ConservarHtml) no.
+/README.html
+/*.md.html
+/herramientas/*
+
 # --- Sobras al abrir el .tns con el software de TI-Nspire ---
 *.tns.bak
 *.tnsp.bak
 ~$*
-
+*.zip
 # --- Editores y entornos ---
 .vscode/
 .idea/
