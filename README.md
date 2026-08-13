@@ -1,4 +1,4 @@
-# Flujo de Potencia para TI-Nspire
+# Flujo de Potencia para HP Prime
 
 **`Flujo de Potencia.hpprgm`** — una sola aplicación con interfaz gráfica que
 resuelve flujos de potencia en la calculadora, con cinco métodos:
