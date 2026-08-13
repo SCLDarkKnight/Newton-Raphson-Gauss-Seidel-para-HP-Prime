@@ -1,6 +1,6 @@
 # Flujo de Potencia para TI-Nspire
 
-**`Flujo de Potencia.tns`** — una sola aplicación con interfaz gráfica que
+**`Flujo de Potencia.hpprgm`** — una sola aplicación con interfaz gráfica que
 resuelve flujos de potencia en la calculadora, con cinco métodos:
 
 | Método                       | Tipo      | Qué entrega                                                                      |
@@ -15,65 +15,23 @@ Hecho con amor por **Bernhardt Gotschlich** ·
 [linkedin.com/in/bernhardt-gotschlich](https://www.linkedin.com/in/bernhardt-gotschlich/)
 
 ---
+# Recomendación de uso
+
+**Recuerda verificar SIEMPRE antes de cada cálculo que los parámetros de líneas y voltajes
+estén correctamente ingresados.**
+
 
 ## 1. Instalación
 
-**Requisitos:** TI-Nspire **CX** o **CX II**, CAS o no CAS, con OS **3.0.2 o
-superior**. No necesita el entorno Python de la calculadora.
+**Requisitos:** HP Prime G1, G2 o posterior. No necesita el entorno Python de la calculadora.
 
-1. Conecta la calculadora y abre **TI-Nspire Student Software** (o TI-Nspire
-   CX Connect).
-2. Arrastra `Flujo de Potencia.tns` a la carpeta que quieras del handheld.
-3. Ábrelo desde el explorador de documentos. La app arranca sola.
-
-Para salir de la app, sal del documento como con cualquier otro `.tns`. Si la
-calculadora se queda pegada, mantén **ON** presionado 5 segundos.
+1. Conecta la calculadora y abre **HP Connectivity Kit**.
+2. Arrastra `Flujo de Potencia.hpprgm` a la calculadora.
+3. Ábrelo desde el apartado **`Program`**, que se abre con **`Shift + 1`**.
 
 ---
 
-## 2. La pantalla
-
-```
-┌──────────────────────────────────────────────┐
-│ ◀  2. Barras             Bernhardt Gotschlich│  ← barra de título
-├──────────────────────────────────────────────┤
-│                                              │
-│              área de trabajo                 │
-│         (tablas, botones, resultados)        │
-│                                              │
-├──────────────────────────────────────────────┤
-│ Enter: editar  Tab: mover  in/bernhardt-go...│  ← ayuda y autoría
-└──────────────────────────────────────────────┘
-```
-
-El **botón ◀ azul** de arriba a la izquierda siempre vuelve a la pantalla
-anterior, incluso a media edición de una celda. Aparece en todas las
-pantallas menos en Inicio.
-
----
-
-## 3. Controles
-
-| Tecla                     | Acción                                                                              |
-| ------------------------- | ------------------------------------------------------------------------------------ |
-| **flechas**         | mover el cursor por la tabla / desplazar los resultados                              |
-| **tab**             | pasar al siguiente elemento (tabla → botones)                                       |
-| **enter**           | editar la celda, activar el botón, cambiar el tipo de barra                         |
-| *escribir un número*   | empieza a editar la celda directamente                                               |
-| **esc**             | cancelar la edición, o volver atrás                                                |
-| **del**             | sobre una celda, la vacía para escribir de cero; editando, borra el último dígito |
-| **menu**            | menú de la app (Atrás, Inicio, Método, Calcular, Ver matriz Y…)                  |
-| **7** / **3** | página arriba / abajo en los resultados                                             |
-| **1** / **9** | ir al principio / al final de los resultados                                         |
-
-También responde al **touchpad**: toca botones, celdas y el botón ◀.
-
-Para escribir un número negativo usa la tecla de negación **(−)**; también se
-acepta el guion normal del teclado.
-
----
-
-## 4. Flujo de trabajo
+## 2. Flujo de trabajo
 
 ```
 Inicio ──► Sistema ──► Barras ──► Líneas  ó  Matriz Y ──► Calcular ──► Resultados
@@ -85,27 +43,27 @@ Inicio ──► Sistema ──► Barras ──► Líneas  ó  Matriz Y ──
 4. **Líneas** o **Matriz Y** — la topología de la red.
 5. **Calcular** — salta a Resultados.
 
-Puedes ir y volver por las pantallas con ◀ o con el menú sin perder nada: los
+Puedes ir y volver por las pantallas con ◀ sin perder nada: los
 datos quedan guardados mientras la app esté abierta. Cambiar de método **no
 borra** los datos, así que puedes resolver el mismo sistema con los cinco
-métodos y comparar.
+métodos y comparar muy rápidamente.
 
 ---
 
-## 5. Convenciones (léelo antes de ingresar datos)
+## 3. Convenciones (léelo antes de ingresar datos)
 
 | Cosa                             | Convención                                                                                                                                               |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Unidades**               | todo en**por unidad (pu) y en base común**. La app no maneja MVA ni kV                                                                             |
-| **Signo de `P` y `Q`** | es potencia**inyectada**: generación **positiva**, carga **negativa**. Una carga de 50 MW en base 100 MVA se ingresa como `P = -0.5` |
-| **Ángulos**               | siempre en**radianes** (el flujo DC además los muestra en grados)                                                                                  |
-| **Shunt `Bsh`**          | se ingresa el**total** de la línea; la app pone la mitad en cada extremo (modelo π)                                                               |
+| **Unidades**               | todo en **por unidad (pu) y en base común**. La app no maneja MVA ni kV                                                                             |
+| **Signo de `P` y `Q`** | es potencia **inyectada**: generación **positiva**, carga **negativa**. Una carga de 50 MW en base 100 MVA se ingresa como `P = -0.5` |
+| **Ángulos**               | siempre en **radianes** (el flujo DC además los muestra en grados)                                                                                  |
+| **Shunt `Bsh`**          | se ingresa el **total** de la línea; la app pone la mitad en cada extremo (modelo π)                                                               |
 | **Matriz Y**               | simétrica: ingresas solo el triángulo superior y se completa sola                                                                                       |
-| **Barra slack**            | debe haber**exactamente una**. Al marcar una barra como SL, las demás pasan a PQ automáticamente                                                  |
+| **Barra slack**            | debe haber **exactamente una**. Al marcar una barra como SL, las demás pasan a PQ automáticamente                                                  |
 
 ---
 
-## 6. Datos de barras
+## 4. Datos de barras
 
 Pantalla **Barras**. Una fila por barra, siete columnas:
 
@@ -113,8 +71,8 @@ Pantalla **Barras**. Una fila por barra, siete columnas:
 | ---------- | ------------------------------------------------------------------------- |
 | `#`      | número de barra (no editable)                                            |
 | `Tipo`   | `SL` (slack), `PV` o `PQ` — con **enter** o ◀ ▶ va rotando |
-| `P`      | potencia activa**programada** (pu)                                  |
-| `Q`      | potencia reactiva**programada** (pu)                                |
+| `P`      | potencia activa **programada** (pu)                                  |
+| `Q`      | potencia reactiva **programada** (pu)                                |
 | `\|V\|esp` | voltaje al que está regulada la barra (pu) — solo SL y PV               |
 | `V0`     | estimación inicial del voltaje (pu) — solo PQ                           |
 | `ang0`   | ángulo inicial (rad)                                                     |
@@ -140,11 +98,11 @@ mismo resultado con cualquiera de ellos.
 
 ---
 
-## 7. Ingreso de la red
+## 5. Ingreso de la red
 
 En **Sistema** eliges entre los dos modos.
 
-### Modo *Líneas* (recomendado)
+### Modo *Líneas* _(recomendado)_
 
 Pantalla **Líneas**. Una fila por línea:
 
@@ -177,7 +135,7 @@ resultados.
 
 ---
 
-## 8. Qué método usar
+## 6. Qué método usar
 
 | Método                       | Iteraciones típicas | Fuerte en                                             | Ojo con                         |
 | ----------------------------- | -------------------- | ----------------------------------------------------- | ------------------------------- |
@@ -203,10 +161,11 @@ y ángulo respecto de la solución exacta:
 
 ---
 
-## 9. Casos paso a paso
+## 7. Casos paso a paso
+Puedes probar el funcionamiento del código sin tener que ingresar repetitivamente los valores
+Sólo carga el ejemplo sigiuendo la ruta **Inicio ▸ Cargar ejemplo (3 barras)**:
 
-Todos usan el mismo sistema, el que carga **Inicio ▸ Cargar ejemplo
-(3 barras)**:
+Se cargará automáticamente un programa preestablecido con los siguientes parámetros:
 
 **Barras**
 
@@ -391,11 +350,11 @@ Cualquier dato se puede cambiar y volver a calcular sin rehacer el resto:
 
 ---
 
-## 10. Cómo leer los resultados
+## 8. Cómo leer los resultados
 
-La pantalla de Resultados es un informe desplazable. Muévete con las flechas,
-**7**/**3** para paginar y **1**/**9** para ir al inicio o al final. Si el
-contenido es más ancho que la pantalla aparece una **barra azul abajo**:
+La pantalla de Resultados es un informe desplazable. Muévete con las flechas
+para desplazarte por el informe generado. Si el
+contenido es más ancho que la pantalla:
 desplázate con ◀ ▶ para ver el resto de las columnas.
 
 Bloques comunes:
@@ -433,7 +392,7 @@ Propios del flujo DC:
 
 ---
 
-## 11. Avisos y errores
+## 9. Avisos y errores
 
 | Mensaje                                            | Qué significa                                                            |
 | -------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -455,7 +414,7 @@ Propios del flujo DC:
 
 ---
 
-## 12. Límites
+## 10. Límites
 
 |                     |                                                          |
 | ------------------- | -------------------------------------------------------- |
@@ -466,22 +425,7 @@ Propios del flujo DC:
 
 ---
 
-## 13. Modificar la app
-
-El código fuente es [Flujo de Potencia.lua](<Flujo%20de%20Potencia.lua>). Edítalo
-y regenera el documento:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File herramientas\construir_tns.ps1
-```
-
-El script usa [Luna](https://github.com/ndless-nspire/Luna), el conversor
-`.lua → .tns` de código abierto; si no encuentra `luna.exe` lo compila solo
-(necesita `git` y `gcc` con zlib).
-
----
-
-## 14. Licencia
+## 11. Licencia
 
 Distribuido bajo **GNU General Public License v3.0 (GPLv3)**. Puedes usarlo,
 estudiarlo, modificarlo y redistribuirlo, siempre que cualquier trabajo
